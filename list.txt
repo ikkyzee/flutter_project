@@ -1,0 +1,37 @@
+Kategori: Semua kategori
+
+Wilayah,kue nastar: (15/02/25 - 21/10/25),kue lebaran: (15/02/25 - 21/10/25)
+Gorontalo,54%,46%
+Lampung,52%,48%
+Kepulauan Bangka Belitung,45%,55%
+Sulawesi Tenggara,47%,53%
+Sulawesi Tengah,55%,45%
+Kepulauan Riau,46%,54%
+Maluku Utara,46%,54%
+Sulawesi Selatan,54%,46%
+Sulawesi Barat,43%,57%
+Aceh,39%,61%
+Jambi,39%,61%
+Sumatera Utara,47%,53%
+Riau,42%,58%
+Jawa Tengah,48%,52%
+Jawa Barat,47%,53%
+Kalimantan Timur,41%,59%
+Sumatera Barat,36%,64%
+Bengkulu,38%,62%
+Banten,42%,58%
+Kalimantan Utara,100%,
+Maluku,100%,
+Sumatera Selatan,39%,61%
+Papua Barat,100%,
+Jawa Timur,39%,61%
+Kalimantan Barat,35%,65%
+Papua,49%,51%
+Daerah Khusus Ibukota Jakarta,41%,59%
+Kalimantan Selatan,46%,54%
+Daerah Istimewa Yogyakarta,36%,64%
+Nusa Tenggara Timur,65%,35%
+Kalimantan Tengah,36%,64%
+Nusa Tenggara Barat,39%,61%
+Bali,39%,61%
+Sulawesi Utara,,100%
